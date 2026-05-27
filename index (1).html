@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>⚔️ Dark Fantasy Tools</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Partículas de fundo -->
+  <div class="particles" id="particles"></div>
+
+  <!-- Cabeçalho -->
+  <header class="site-header">
+    <div class="skull-icon">☠</div>
+    <h1 class="site-title">DARK FANTASY TOOLS</h1>
+    <div class="skull-icon">☠</div>
+  </header>
+
+  <!-- Navegação entre ferramentas -->
+  <nav class="tab-nav">
+    <button class="tab-btn active" data-tab="stopwatch">⏱ CRONÔMETRO</button>
+    <button class="tab-btn" data-tab="calculator">🔢 CALCULADORA</button>
+  </nav>
+
+  <main class="main-content">
+
+    <!-- ===== CRONÔMETRO ===== -->
+    <section class="panel" id="stopwatch">
+      <div class="panel-title">
+        <span class="rune">ᚱ</span> CRONÔMETRO <span class="rune">ᚱ</span>
+      </div>
+
+      <div class="display-frame">
+        <div class="display-inner">
+          <div class="time-display" id="timeDisplay">00:00:00</div>
+          <div class="ms-display" id="msDisplay">.000</div>
+        </div>
+        <div class="corner tl"></div>
+        <div class="corner tr"></div>
+        <div class="corner bl"></div>
+        <div class="corner br"></div>
+      </div>
+
+      <div class="btn-row">
+        <button class="pixel-btn btn-green" id="startBtn">▶ START</button>
+        <button class="pixel-btn btn-yellow" id="lapBtn" disabled>⚑ LAP</button>
+        <button class="pixel-btn btn-red" id="resetBtn">✕ RESET</button>
+      </div>
+
+      <div class="laps-container">
+        <div class="laps-title" id="lapsTitle" style="display:none;">— REGISTROS —</div>
+        <ul class="laps-list" id="lapsList"></ul>
+      </div>
+    </section>
+
+    <!-- ===== CALCULADORA ===== -->
+    <section class="panel hidden" id="calculator">
+      <div class="panel-title">
+        <span class="rune">ᚴ</span> CALCULADORA <span class="rune">ᚴ</span>
+      </div>
+
+      <div class="display-frame calc-frame">
+        <div class="display-inner calc-inner">
+          <div class="calc-expression" id="calcExpression">&nbsp;</div>
+          <div class="calc-result" id="calcResult">0</div>
+        </div>
+        <div class="corner tl"></div>
+        <div class="corner tr"></div>
+        <div class="corner bl"></div>
+        <div class="corner br"></div>
+      </div>
+
+      <div class="calc-grid">
+        <!-- Linha 1 -->
+        <button class="calc-btn btn-func" data-action="clear">C</button>
+        <button class="calc-btn btn-func" data-action="sign">±</button>
+        <button class="calc-btn btn-func" data-action="percent">%</button>
+        <button class="calc-btn btn-op" data-action="op" data-val="÷">÷</button>
+        <!-- Linha 2 -->
+        <button class="calc-btn btn-num" data-action="num" data-val="7">7</button>
+        <button class="calc-btn btn-num" data-action="num" data-val="8">8</button>
+        <button class="calc-btn btn-num" data-action="num" data-val="9">9</button>
+        <button class="calc-btn btn-op" data-action="op" data-val="×">×</button>
+        <!-- Linha 3 -->
+        <button class="calc-btn btn-num" data-action="num" data-val="4">4</button>
+        <button class="calc-btn btn-num" data-action="num" data-val="5">5</button>
+        <button class="calc-btn btn-num" data-action="num" data-val="6">6</button>
+        <button class="calc-btn btn-op" data-action="op" data-val="−">−</button>
+        <!-- Linha 4 -->
+        <button class="calc-btn btn-num" data-action="num" data-val="1">1</button>
+        <button class="calc-btn btn-num" data-action="num" data-val="2">2</button>
+        <button class="calc-btn btn-num" data-action="num" data-val="3">3</button>
+        <button class="calc-btn btn-op" data-action="op" data-val="+">+</button>
+        <!-- Linha 5 -->
+        <button class="calc-btn btn-num span2" data-action="num" data-val="0">0</button>
+        <button class="calc-btn btn-num" data-action="dot">.</button>
+        <button class="calc-btn btn-eq" data-action="equals">=</button>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <span>⚔️ FORJADO NAS TREVAS ⚔️</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
